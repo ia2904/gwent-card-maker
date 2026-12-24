@@ -3,6 +3,8 @@
 > ⚠️ **Status / Estado:** Work in progress — This tool is currently **in development**. / *Herramienta actualmente **en desarrollo**.*
 
 ---
+### 📸 Preview / Vista previa
+<img width="1024" height="542" alt="image" src="https://github.com/user-attachments/assets/c9e0e0cd-155c-4bb9-ae36-afbac61221a7" />
 
 ## English
 
