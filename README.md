@@ -4,7 +4,7 @@
 
 ---
 
-## 🇬🇧 English
+## English
 
 **Gwent Card Maker** is an official companion add-on for **Gwent v5.0** designed to create, customize, export, and print your own custom cards or complete faction decks 100% offline.
 
@@ -24,7 +24,7 @@
 
 ---
 
-## 🇪🇸 Español
+## Español
 
 **Gwent Card Maker** es un complemento oficial para **Gwent v5.0** diseñado para crear, personalizar, exportar e imprimir tus propias cartas o mazos completos de facción de manera 100 % offline.
 
